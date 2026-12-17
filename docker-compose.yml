@@ -1,0 +1,8 @@
+services:
+  deathmatch:
+    image: ghcr.io/luuu-k/cs16-deathmatch:1.0
+    container_name: cs16-deathmatch
+    restart: unless-stopped
+    ports:
+      - "27016:27016/udp"
+      - "27016:27016/tcp"
