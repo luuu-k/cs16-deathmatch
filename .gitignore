@@ -1,0 +1,9 @@
+﻿.env
+.env.*
+!.env.example
+*.log
+*.dmp
+*.mdmp
+Thumbs.db
+.DS_Store
+reunion.zip
