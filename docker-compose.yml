@@ -1,6 +1,6 @@
 services:
   deathmatch:
-    image: ghcr.io/luuu-k/cs16-deathmatch:1.0
+    image: luuk7/cs16-deathmatch:1.0
     container_name: cs16-deathmatch
     restart: unless-stopped
     ports:
